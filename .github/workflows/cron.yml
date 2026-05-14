@@ -1,0 +1,21 @@
+name: Scheduled publishing
+
+on:
+  schedule:
+    # Run every 5 minutes — adjust cadence as needed
+    - cron: '*/5 * * * *'
+  workflow_dispatch:  # allow manual trigger for testing
+
+jobs:
+  publish-scheduled:
+    name: Publish scheduled content
+    runs-on: ubuntu-latest
+    # Only run when CRON_SECRET is configured
+    if: ${{ vars.SITE_URL != '' }}
+    steps:
+      - name: Trigger publish-scheduled endpoint
+        run: |
+          curl --fail -X POST "${{ vars.SITE_URL }}/api/admin/publish-scheduled" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+            -H "Content-Type: application/json" \
+            --max-time 30

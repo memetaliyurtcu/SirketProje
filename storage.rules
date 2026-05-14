@@ -1,0 +1,64 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Check if user has admin custom claim (set via Firebase Admin SDK)
+    function hasAdminClaim() {
+      return isAuthenticated() && 
+             request.auth.token.admin == true;
+    }
+    
+    // Check if user has editor custom claim
+    function hasEditorClaim() {
+      return isAuthenticated() && 
+             request.auth.token.editor == true;
+    }
+    
+    // User is admin or editor via custom claims
+    function isAdminOrEditor() {
+      return hasAdminClaim() || hasEditorClaim();
+    }
+    
+    // Public folder - readable by everyone, writable by admins/editors
+    match /public/{allPaths=**} {
+      allow read: if true;
+      allow write: if isAdminOrEditor();
+    }
+    
+    // Events images
+    match /events/{eventId}/{allPaths=**} {
+      allow read: if true;
+      allow write: if isAdminOrEditor();
+    }
+    
+    // Publications PDFs
+    match /publications/{publicationId}/{allPaths=**} {
+      allow read: if true;
+      allow write: if isAdminOrEditor();
+    }
+    
+    // Downloads files
+    match /downloads/{downloadId}/{allPaths=**} {
+      allow read: if true;
+      allow write: if isAdminOrEditor();
+    }
+    
+    // Site pages assets
+    match /pages/{pageId}/{allPaths=**} {
+      allow read: if true;
+      allow write: if isAdminOrEditor();
+    }
+    
+    // Temporary uploads folder
+    match /temp/{userId}/{allPaths=**} {
+      allow read: if isAdminOrEditor();
+      allow write: if isAuthenticated() && request.auth.uid == userId;
+    }
+  }
+}

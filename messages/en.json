@@ -1,0 +1,1066 @@
+{
+  "Metadata": {
+    "title": "Your Project Name",
+    "description": "A short description of your project and its goals.",
+    "siteName": "Project",
+    "keywords": "project, erasmus+, education, research, outputs, partners"
+  },
+  "Common": {
+    "title": "Project",
+    "siteName": "Project",
+    "description": "Your Project Name – short tagline here",
+    "underDevelopment": "Under Development",
+    "searchPlaceholder": "Search...",
+    "aboutUs": "About Us",
+    "contact": "Contact",
+    "objectives": "Objectives",
+    "project": "Project",
+    "resources": "Resources",
+    "results": "Results",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "rightsReserved": "All rights reserved."
+  },
+  "Nav": {
+    "home": "Home",
+    "ourProject": "Our Project",
+    "project": "Project",
+    "aboutProject": "About Project",
+    "aboutProjectDesc": "Overview, information, and objectives",
+    "projectActivities": "Project Activities",
+    "projectActivitiesDesc": "Activities undertaken across the project",
+    "results": "Results",
+    "overviewAbout": "About the Project",
+    "overviewAboutDesc": "Learn about background, objectives, and methodology",
+    "goals": "Project Objectives",
+    "goalsDesc": "Our mission and key objectives",
+    "partners": "Partners",
+    "partnersDesc": "International partnership across partner countries",
+    "newsDesc": "Project meetings and newsletters",
+    "newsletter": "Newsletter",
+    "newsletterDesc": "Project newsletters as PDF",
+    "projectActivity": "Activities",
+    "overviewActivity": "All Activities",
+    "overviewActivityDesc": "Overview of all project activities and progress",
+    "materialDevelopment": "Material Development",
+    "materialDevelopmentDesc": "Development of project materials",
+    "testingPhase": "Testing Phase",
+    "testingPhaseDesc": "Testing materials with target groups",
+    "tpm": "Project Meetings",
+    "tpmDesc": "Transnational Project Meetings across partner countries",
+    "dissemination": {
+      "title": "Dissemination"
+    },
+    "disseminationDesc": "Multiplier events and training workshops",
+    "multiplierEvents": "Multiplier Events",
+    "multiplierEventsDesc": "Events presenting and disseminating project results",
+    "trainingWorkshops": "Training Workshops",
+    "trainingWorkshopsDesc": "Practical workshops for trainers and educators",
+    "deliverables": "Results",
+    "outputOne": "Output One",
+    "outputOneDesc": "Description of Output One",
+    "outputTwo": "Output Two",
+    "outputTwoDesc": "Description of Output Two",
+    "outputThree": "Output Three",
+    "outputThreeDesc": "Description of Output Three",
+    "outputBook": "Project Book",
+    "outputBookDesc": "Project documentation and findings",
+    "outputArticles": "Articles & Reports",
+    "news": "News",
+    "events": "News & Events",
+    "publications": "Publications",
+    "downloads": "Downloads",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Home": {
+    "heroTag": "Your Programme Label",
+    "heroSubtitle": "Short tagline summarising the mission of your project",
+    "heroText": "Your project aims to [describe main objective] by [describe approach].",
+    "heroText2": "Describe the problem or need your project addresses in one or two sentences.",
+    "heroText3": "Explain how your project creates impact and who benefits from it.",
+    "title": "Your Project Name",
+    "description": "Short tagline summarising the mission of your project",
+    "siteName": "Project",
+    "discoverBtn": "Learn More About the Project",
+    "viewOutputsBtn": "View Outputs",
+    "about": {
+      "label": "About the Project",
+      "headline": "About the Project",
+      "text1": "Introduce the project and its core purpose in one or two sentences.",
+      "text2": "Explain the problem or gap the project is designed to address.",
+      "text3": "Describe the target groups or communities the project serves.",
+      "text4": "Summarise the project's approach and the type of outputs it produces.",
+      "learnMore": "Learn More"
+    },
+    "objectives": {
+      "label": "Project Objectives",
+      "headline": "Project Objectives",
+      "items": [
+        {
+          "title": "Objective One",
+          "desc": "Describe the first key objective of your project."
+        },
+        {
+          "title": "Objective Two",
+          "desc": "Describe the second key objective of your project."
+        },
+        {
+          "title": "Objective Three",
+          "desc": "Describe the third key objective of your project."
+        },
+        {
+          "title": "Objective Four",
+          "desc": "Describe the fourth key objective of your project."
+        }
+      ]
+    },
+    "stats": {
+      "partners": "Partner Organisations",
+      "activities": "Project Activities",
+      "deliverables": "Project Outputs",
+      "countries": "Countries Involved"
+    },
+    "activities": {
+      "label": "Project Activities",
+      "headline": "Project Activities",
+      "desc": "The project includes a range of activities aimed at developing, testing, and disseminating its outputs.",
+      "viewAll": "View All Activities",
+      "viewDetails": "View Details",
+      "financialTraining": {
+        "title": "Output One",
+        "description": "A short description of Output One and what it delivers."
+      },
+      "boardGame": {
+        "title": "Output Two",
+        "description": "A short description of Output Two and what it delivers."
+      },
+      "manageMoney": {
+        "title": "Output Three",
+        "description": "A short description of Output Three and what it delivers."
+      },
+      "outputOne": {
+        "title": "Output One",
+        "description": "A short description of Output One and what it delivers."
+      },
+      "outputTwo": {
+        "title": "Output Two",
+        "description": "A short description of Output Two and what it delivers."
+      },
+      "eventsTitle": "News & Events",
+      "eventsDesc": "Project meetings, multiplier events, and workshops across partner countries."
+    },
+    "targetGroups": {
+      "label": "Target Groups",
+      "headline": "Who Benefits from This Project?",
+      "desc": "The project supports a defined set of target groups and stakeholders.",
+      "primary": {
+        "title": "Primary Target Groups",
+        "items": [
+          "Primary target group one",
+          "Primary target group two",
+          "Primary target group three",
+          "Primary target group four"
+        ]
+      },
+      "secondary": {
+        "title": "Secondary Target Groups",
+        "items": [
+          "Secondary target group one",
+          "Secondary target group two",
+          "Secondary target group three"
+        ]
+      },
+      "stakeholders": {
+        "title": "Stakeholders",
+        "items": ["Stakeholder type one", "Stakeholder type two", "Stakeholder type three"]
+      }
+    },
+    "upcomingEvents": {
+      "label": "Stay Updated",
+      "title": "Latest News",
+      "description": "Stay informed about project progress.",
+      "viewTPM": "View Project Meetings",
+      "viewSeminars": "View Workshops",
+      "viewEvents": "View All Events"
+    },
+    "deliverables": {
+      "label": "Project Results",
+      "headline": "Project Results",
+      "desc": "The project develops a set of outputs designed to deliver practical value. All outputs are tested, translated where applicable, and made freely available.",
+      "viewAll": "View All Results",
+      "viewDetails": "View Details"
+    },
+    "downloads": {
+      "label": "Downloads",
+      "headline": "Free Access to All Materials",
+      "desc": "All project outputs are available for free download. Materials are designed to be practical and accessible for a wide audience.",
+      "allLanguages": "All resources are available in multiple languages.",
+      "downloadAll": "Download All Materials",
+      "browseByLanguage": "Browse Materials by Language"
+    },
+    "partners": {
+      "label": "International Partnership",
+      "headline": "Project Partners",
+      "desc": "The project is implemented by an international partnership. Each partner contributes expertise in their field, ensuring high-quality results and effective dissemination.",
+      "viewAll": "View All Partners"
+    },
+    "cta": {
+      "title": "Access Our Materials",
+      "desc": "All project outputs are freely available. Explore the materials or get in touch.",
+      "download": "Download Materials",
+      "contact": "Contact Us"
+    }
+  },
+  "Footer": {
+    "projectInfo": "Your Programme Label",
+    "projectDesc": "Short description of the project for the footer.",
+    "project": "Project",
+    "resources": "Resources",
+    "contact": "Contact",
+    "aboutUs": "About the Project",
+    "objectives": "Objectives",
+    "results": "Project Results",
+    "navigation": "Navigation",
+    "fundedBy": "Co-funded by the [Programme Name] of the [Organisation].",
+    "euDisclaimer": "The funder's support for the production of this publication does not constitute an endorsement of the contents, which reflect the views only of the authors.",
+    "moreInfo": "More information:",
+    "rightsReserved": "All rights reserved.",
+    "copyright": "© Project. All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "license": "This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.",
+    "common": {
+      "underDevelopment": "Under Development"
+    }
+  },
+  "OurProject": {
+    "heroTag": "About the Project",
+    "heroTitle": "About the Project",
+    "heroSubtitle": "Learn more about the background, objectives, methodology, and impact of the project.",
+    "projectTitle": "Your Project Name",
+    "projectNumber": "Project Number",
+    "duration": "Duration",
+    "coordinator": "Coordinator",
+    "fundingProgramme": "Funding Programme",
+    "infoTitle": "Project Information",
+    "partnerCountries": "Partner Countries",
+    "deliverables": "Project Results",
+    "specificationsLabel": "Project Details",
+    "organizationsLabel": "organisations",
+    "countriesLabel": "Countries",
+    "partnersLabel": "Partners",
+    "overview": {
+      "label": "Project Overview",
+      "headline": "Project Overview",
+      "text1": "Introduce the project and its main focus in one or two sentences.",
+      "text2": "Describe the context or background that makes this project relevant.",
+      "text3": "Explain what the project sets out to achieve.",
+      "text4": "Describe the approach, methodology, or type of outputs the project produces."
+    },
+    "aim": {
+      "label": "Project Aim",
+      "headline": "Project Aim",
+      "text1": "Summarise the primary aim of the project in one sentence.",
+      "text2": "Describe what the project seeks to achieve for its target groups."
+    },
+    "problemAnalysis": {
+      "label": "Problem and Needs Analysis",
+      "headline": "Problem and Needs Analysis",
+      "text1": "Describe the main problem or challenge that motivates the project.",
+      "text2": "Explain the specific needs of the target groups.",
+      "text3": "Describe the gaps in existing resources or approaches.",
+      "consequences": [
+        "Consequence one of the identified problem",
+        "Consequence two of the identified problem",
+        "Consequence three of the identified problem"
+      ],
+      "text4": "Describe which groups are most affected by the identified problem.",
+      "text5": "Explain how the project responds to these needs."
+    },
+    "objectives": {
+      "label": "Project Objectives",
+      "title": "Project Objectives",
+      "headline": "Project Objectives",
+      "desc": "The project aims to achieve the following objectives:",
+      "items": [
+        {
+          "title": "Objective One",
+          "desc": "Describe the first key objective of your project."
+        },
+        {
+          "title": "Objective Two",
+          "desc": "Describe the second key objective of your project."
+        },
+        {
+          "title": "Objective Three",
+          "desc": "Describe the third key objective of your project."
+        },
+        {
+          "title": "Objective Four",
+          "desc": "Describe the fourth key objective of your project."
+        },
+        {
+          "title": "Objective Five",
+          "desc": "Describe the fifth key objective of your project."
+        }
+      ]
+    },
+    "outputsLabel": "Project Results",
+    "outputsTitle": "Project Results",
+    "outputsDesc": "The project develops a set of main outputs. These outputs are adapted, tested, and made freely available.",
+    "exploreDeliverablesTitle": "Explore Our Results",
+    "exploreDeliverablesDesc": "Discover the materials and outputs we are developing.",
+    "outputs": {
+      "outputOne": {
+        "title": "Output One",
+        "desc": "A description of Output One — what it contains, who it is for, and how it is used."
+      },
+      "boardGame": {
+        "title": "Output Two",
+        "desc": "A description of Output Two — what it contains, who it is for, and how it is used."
+      },
+      "manageMoney": {
+        "title": "Output Three",
+        "desc": "A description of Output Three — what it contains, who it is for, and how it is used."
+      }
+    },
+    "targetGroups": {
+      "label": "Target Groups",
+      "headline": "Target Groups",
+      "desc": "The project addresses the following target groups:",
+      "primary": {
+        "title": "Primary Target Groups",
+        "items": [
+          "Primary target group one",
+          "Primary target group two",
+          "Primary target group three",
+          "Primary target group four"
+        ]
+      },
+      "secondary": {
+        "title": "Secondary Target Groups",
+        "items": [
+          "Secondary target group one",
+          "Secondary target group two",
+          "Secondary target group three"
+        ]
+      },
+      "stakeholders": {
+        "title": "Stakeholders",
+        "items": ["Stakeholder type one", "Stakeholder type two", "Stakeholder type three"]
+      }
+    },
+    "methodology": {
+      "label": "Methodology",
+      "headline": "Methodology",
+      "text1": "Describe the overall approach or methodology the project follows.",
+      "text2": "Describe how the outputs are developed, for example:",
+      "methods": [
+        "Method or principle one",
+        "Method or principle two",
+        "Method or principle three"
+      ],
+      "text3": "Describe how outputs are tested or validated.",
+      "text4": "Describe any translation or localisation steps."
+    },
+    "implementation": {
+      "label": "Project Implementation",
+      "headline": "Project Implementation",
+      "desc": "The project is implemented in the following phases:",
+      "phases": [
+        "Phase one — planning and preparation",
+        "Phase two — development of outputs",
+        "Phase three — testing and adaptation",
+        "Phase four — dissemination and promotion"
+      ],
+      "text": "Partner collaboration and regular meetings ensure effective implementation across all phases."
+    },
+    "impact": {
+      "label": "Expected Impact",
+      "headline": "Expected Impact",
+      "text1": "Describe the expected short-term impact of the project.",
+      "text2": "Explain the broader contribution the project makes to its field:",
+      "contributions": ["Impact area one", "Impact area two", "Impact area three"],
+      "text3": "Describe how the project results are designed to be sustainable beyond the project period."
+    },
+    "results": {
+      "items": [
+        { "metric": "Partners", "value": 4, "suffix": "", "desc": "International organisations" },
+        { "metric": "Countries", "value": 4, "suffix": "", "desc": "Partner countries" },
+        { "metric": "Outputs", "value": 3, "suffix": "", "desc": "Project outputs" },
+        { "metric": "Languages", "value": 4, "suffix": "", "desc": "Available languages" }
+      ]
+    },
+    "partners": {
+      "label": "International Partnership",
+      "headline": "Project Partners",
+      "desc": "The project is implemented by an international partnership. Each partner contributes specific expertise to ensure high-quality outputs and effective dissemination.",
+      "viewAll": "View All Partners"
+    },
+    "cta": {
+      "title": "Access Our Materials",
+      "desc": "Download our outputs or contact us for more information.",
+      "button": "Contact Us"
+    },
+    "status": {
+      "planned": "Planned",
+      "inProgress": "In Progress",
+      "ongoing": "Ongoing",
+      "inDevelopment": "In Development",
+      "completed": "Completed"
+    }
+  },
+  "Partners": {
+    "heroTitle": "Project Partners",
+    "heroSubtitle": "Discover the organisations collaborating in the project and their contributions.",
+    "backLink": "Back to Project",
+    "intro": "The project is implemented by an international partnership. Each organisation contributes knowledge and experience to ensure that the project results are practical, accessible, and relevant for the target groups.",
+    "consortiumLabel": "International Consortium",
+    "consortiumTitle": "Partner Organisations",
+    "consortiumDesc": "Each partner brings unique expertise to develop, test, and disseminate our project outputs.",
+    "partners": {
+      "coordinator": {
+        "name": "Coordinator Organisation",
+        "role": "Project Coordinator",
+        "country": "Country",
+        "desc": "The coordinator is responsible for the overall management of the project. Replace this text with a description of your coordinating organisation and its role."
+      },
+      "partner1": {
+        "name": "Partner Organisation 1",
+        "role": "Partner Organisation",
+        "country": "Country",
+        "desc": "Partner 1 contributes expertise in [field]. Replace this text with a description of the partner and its specific role in the project."
+      },
+      "partner2": {
+        "name": "Partner Organisation 2",
+        "role": "Partner Organisation",
+        "country": "Country",
+        "desc": "Partner 2 contributes expertise in [field]. Replace this text with a description of the partner and its specific role in the project."
+      },
+      "partner3": {
+        "name": "Partner Organisation 3",
+        "role": "Partner Organisation",
+        "country": "Country",
+        "desc": "Partner 3 contributes expertise in [field]. Replace this text with a description of the partner and its specific role in the project."
+      }
+    },
+    "internationalCooperation": {
+      "title": "International Cooperation",
+      "text": "The collaboration between partners from different countries allows the project to combine diverse perspectives and expertise. This international dimension strengthens the quality of results and ensures that outputs are adaptable to different contexts."
+    },
+    "rolesResponsibilities": {
+      "title": "Roles and Responsibilities",
+      "desc": "Each partner has clearly defined responsibilities within the project:",
+      "items": [
+        "Project coordination and management",
+        "Development of outputs",
+        "Testing and adaptation of content",
+        "Translation and localisation",
+        "Dissemination and outreach"
+      ],
+      "text": "This structured division of roles ensures efficient implementation and high-quality results."
+    },
+    "disseminationCollab": {
+      "title": "Dissemination and Collaboration",
+      "text": "All partners actively contribute to dissemination activities to ensure that the project results reach a wide audience. Continuous collaboration keeps the project aligned with its objectives."
+    },
+    "contactUs": "Contact Us",
+    "ctaTitle": "Interested in Collaboration?",
+    "ctaDesc": "Get in touch to learn more about the project or explore partnership opportunities.",
+    "noPartners": "No partners found.",
+    "roleCoordinator": "Project Coordinator",
+    "rolePartner": "Partner Organisation",
+    "contributions": {
+      "coordination": "Coordination",
+      "communication": "Partner communication",
+      "dissemination": "Dissemination",
+      "digitalStructures": "Digital structures",
+      "materialDevelopment": "Material development",
+      "inclusion": "Inclusion & accessibility",
+      "testing": "Testing & usability",
+      "trainingMaterials": "Training materials",
+      "qualityAssurance": "Quality assurance",
+      "financialEducation": "Expertise area",
+      "implementation": "Implementation",
+      "outreach": "Target-group outreach"
+    }
+  },
+  "Downloads": {
+    "heroTag": "Project Materials",
+    "heroTitle": "Downloads",
+    "heroSubtitle": "Access all materials developed within the project. All resources are available free of charge.",
+    "intro": "The project provides a set of materials for use by target groups and practitioners.",
+    "introFeatures": [
+      "Practical and easy to use",
+      "Relevant to real-world needs",
+      "Suitable for different contexts",
+      "Available in multiple languages"
+    ],
+    "introUsage": "The materials can be used in workshops, training sessions, or for individual study.",
+    "availableIn": "Available in",
+    "languages": "languages",
+    "item": "item",
+    "items": "items",
+    "downloads": "downloads",
+    "totalDownloads": "Total Downloads",
+    "sections": {
+      "boardGame": {
+        "title": "Output Two",
+        "desc": "Description of Output Two download materials."
+      },
+      "outputOne": {
+        "title": "Output One",
+        "desc": "Description of Output One download materials."
+      },
+      "manageMoney": {
+        "title": "Output Three",
+        "desc": "Description of Output Three download materials."
+      }
+    },
+    "browseByLanguage": {
+      "title": "Browse by Language",
+      "desc": "You can access all materials in your preferred language. Each language version includes the full set of available materials."
+    },
+    "howToUse": {
+      "title": "How to Use the Materials",
+      "desc": "The materials developed in this project are designed to be flexible and adaptable. They can be used in:",
+      "contexts": [
+        "Training sessions and workshops",
+        "Educational institutions",
+        "Non-formal learning environments",
+        "Individual self-study"
+      ],
+      "note": "The content can be adapted to the needs of different target groups and contexts."
+    },
+    "importantInfo": {
+      "title": "Important Information",
+      "text": "All materials are provided free of charge as part of the project. They are intended for educational purposes and may be used, shared, and adapted in non-commercial contexts."
+    },
+    "printingInstructions": {
+      "title": "Before You Start",
+      "subtitle": "Recommended print settings:",
+      "gameBoard": "Main document → 1 copy",
+      "cards": "Supplementary materials → as needed",
+      "instructions": "Instructions → 1 copy",
+      "balanceSummary": "Worksheets → 1 copy per participant",
+      "tip": "Print in colour for the best experience.",
+      "greenTip": "Print only what you need and store materials for future reuse."
+    },
+    "noDownloads": {
+      "title": "No Downloads Available Yet",
+      "desc": "Materials are currently being developed. Check back soon!"
+    }
+  },
+  "Contact": {
+    "heroTag": "Get in Touch",
+    "heroTitle": "Contact",
+    "heroSubtitle": "If you have any questions about the project or would like to learn more, please get in touch.",
+    "intro": "The project is coordinated by the lead organisation. The coordinator is responsible for communication and can provide support regarding project activities, materials, and dissemination.",
+    "formTitle": "Contact Form",
+    "formDesc": "If you would like to get in touch, please use the form below.",
+    "viewMap": "View on Map",
+    "infoLabels": {
+      "address": "Address",
+      "email": "Email",
+      "phone": "Phone",
+      "officeHours": "Office Hours"
+    },
+    "contactDetails": "Contact Details",
+    "coordinatorRole": "Project Coordinator",
+    "addressFallback": "City, Country",
+    "emailFallback": "info@example.com",
+    "phoneFallback": "",
+    "hoursFallback": "Monday - Friday, 9:00 - 17:00",
+    "generalInquiries": {
+      "title": "General Inquiries",
+      "text": "For questions related to the project, materials, or collaboration opportunities, please contact us via email. We will respond as soon as possible."
+    },
+    "followProject": {
+      "title": "Follow the Project",
+      "text": "You can follow project updates and activities through our communication channels."
+    },
+    "responsibility": "The coordinating organisation is responsible for the management and communication of the project."
+  },
+  "Events": {
+    "heroTag": "News & Updates",
+    "heroTitle": "News & Updates",
+    "heroSubtitle": "Stay informed about the latest developments, activities, and results of the project.",
+    "newslettersTitle": "Newsletters",
+    "newslettersDesc": "Download project newsletters in PDF format.",
+    "newsletter": "Newsletter",
+    "downloadPdf": "Download PDF",
+    "languagesAvailable": "Available in",
+    "germanPending": "Coming soon",
+    "newsletterIssueLabel": "Issue",
+    "newsletterOpen": "Open",
+    "newsletterPreview": "Preview",
+    "newsletterPreviewTitle": "Preview",
+    "newsletterOpenInNewTab": "Open in new tab",
+    "newsletterLoadingPreview": "Loading preview…",
+    "intro": "This section provides regular updates on project progress. Here you will find information about meetings, development phases, and dissemination events.",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "viewDetails": "View Details",
+    "dissemination": {
+      "title": "Dissemination Activities",
+      "desc": "The project includes various dissemination activities to ensure that results reach a wide audience.",
+      "items": [
+        "Sharing results through partner networks",
+        "Publishing updates on digital platforms",
+        "Organising events and workshops",
+        "Promoting outputs to relevant stakeholders"
+      ]
+    },
+    "continuousUpdates": "This section will be regularly updated throughout the project duration.",
+    "noEvents": {
+      "title": "No Events Yet",
+      "desc": "Check back soon for updates on project activities and events."
+    }
+  },
+  "EventDetail": {
+    "backLink": "Back to News",
+    "descriptionLabel": "Description",
+    "galleryLabel": "Gallery",
+    "galleryImageAlt": "Event photo",
+    "addToCalendar": "Add to Calendar",
+    "notFound": "Event not found"
+  },
+  "ActivityDetail": {
+    "backLink": "Back to Activities",
+    "gallery": "Gallery",
+    "downloads": "Downloads",
+    "participants": "Participants",
+    "notFound": "Activity not found",
+    "backToAll": "Back to All Activities",
+    "openPdf": "Open PDF",
+    "languages": "languages",
+    "files": "files",
+    "file": "file",
+    "categories": {
+      "tpm": "Transnational Project Meeting",
+      "materialDevelopment": "Material Development",
+      "testingPhase": "Testing Phase",
+      "multiplierEvent": "Multiplier Event",
+      "dissemination": "Dissemination",
+      "trainingWorkshop": "Training Workshop",
+      "seminar": "Seminar"
+    }
+  },
+  "ProjectActivity": {
+    "heroTag": "Project Activities",
+    "heroTitle": "Activities & Progress",
+    "heroSubtitle": "Track the development and implementation of the project outputs",
+    "activitiesLabel": "Activities",
+    "activitiesTitle": "All Activities",
+    "activitiesDesc": "Browse all project activities and their current status",
+    "entries": "entries",
+    "entry": "entry",
+    "noActivities": "No activities found.",
+    "viewDetails": "View Details",
+    "viewPage": "View Page",
+    "categories": {
+      "tpm": {
+        "title": "Transnational Project Meetings",
+        "desc": "International meetings where partners collaborate on project development and review progress."
+      },
+      "seminars": {
+        "title": "Seminars & Workshops",
+        "desc": "Training sessions and workshops for educators, trainers, and target groups."
+      },
+      "materialDevelopment": {
+        "title": "Material Development",
+        "desc": "Development of project outputs and materials."
+      },
+      "testingPhase": {
+        "title": "Testing Phase",
+        "desc": "Testing and adaptation of materials with target groups."
+      },
+      "dissemination": {
+        "title": "Dissemination",
+        "desc": "Multiplier events, training workshops, and outreach activities."
+      }
+    },
+    "subCategories": {
+      "multiplierEvents": {
+        "title": "Multiplier Events",
+        "desc": "Public events where we present and disseminate project results to wider audiences."
+      },
+      "trainingWorkshops": {
+        "title": "Training Workshops",
+        "desc": "Practical workshops for trainers and educators to deliver project materials."
+      }
+    },
+    "sectionLabel": "Activities",
+    "sectionTitle": "Project Activities",
+    "sectionDesc": "Overview of all activities in the project",
+    "stayUpdated": "Stay Updated",
+    "stayUpdatedDesc": "Follow our progress and upcoming events",
+    "explore": "Explore",
+    "comingSoon": "Coming Soon",
+    "addViaAdmin": "Add via Admin Panel",
+    "contactUs": "Contact Us",
+    "seeInDeliverables": "See in Results",
+    "downloads": "Downloads",
+    "backToActivities": "Back to Activities",
+    "backToDissemination": "Back to Dissemination"
+  },
+  "TPM": {
+    "heroTitle": "Transnational Project Meetings",
+    "heroSubtitle": "International meetings where partners collaborate on project development",
+    "backLink": "Back to Activities",
+    "sectionLabel": "Meetings",
+    "sectionTitle": "Project Meetings",
+    "sectionDesc": "Our partners meet regularly to coordinate, review progress, and plan next steps.",
+    "meetingsHeld": "Meetings Held",
+    "acrossCountries": "Across Countries",
+    "noMeetings": "No meetings yet",
+    "noMeetingsDesc": "Meeting details will be added soon.",
+    "ctaTitle": "Want to Learn More?",
+    "ctaDesc": "Contact us for more information about the project."
+  },
+  "MultiplierEvents": {
+    "heroTitle": "Multiplier Events",
+    "heroSubtitle": "Events to present and disseminate project results to wider audiences",
+    "backLink": "Back to Activities",
+    "backToDissemination": "Back to Dissemination",
+    "sectionLabel": "Events",
+    "sectionTitle": "Multiplier Events",
+    "sectionDesc": "Public events where we share our outputs and project outcomes.",
+    "eventsHeld": "Events Held",
+    "acrossCountries": "Across Countries",
+    "noEvents": "No events yet",
+    "noEventsDesc": "Multiplier events will be announced soon.",
+    "viewTPM": "View Project Meetings",
+    "ctaTitle": "Interested in Our Events?",
+    "ctaDesc": "Contact us to learn about upcoming multiplier events."
+  },
+  "TrainingWorkshops": {
+    "heroTitle": "Training Workshops",
+    "heroSubtitle": "Practical workshops for trainers and educators",
+    "backLink": "Back to Activities",
+    "backToDissemination": "Back to Dissemination",
+    "sectionLabel": "Workshops",
+    "sectionTitle": "Training Workshops",
+    "sectionDesc": "Hands-on workshops where trainers and educators learn to use the project materials effectively.",
+    "workshopsHeld": "Workshops Held",
+    "acrossCountries": "Across Countries",
+    "noWorkshops": "No workshops yet",
+    "noWorkshopsDesc": "Training workshops will be announced soon.",
+    "viewTPM": "View Project Meetings",
+    "ctaTitle": "Interested in Our Workshops?",
+    "ctaDesc": "Contact us to learn about upcoming training workshops."
+  },
+  "NotFound": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "goHome": "Go Home",
+    "goBack": "Go Back",
+    "helpfulLinks": "Helpful Links",
+    "homePage": "Home Page",
+    "aboutProject": "About Project",
+    "downloads": "Downloads",
+    "contact": "Contact",
+    "publications": "Publications",
+    "deliverables": "Results",
+    "activities": "Activities"
+  },
+  "GoalsPage": {
+    "heroTitle": "Project Objectives",
+    "heroSubtitle": "The key objectives the project aims to achieve",
+    "backLink": "Back to Project",
+    "objectivesLabel": "Objectives",
+    "objectivesTitle": "Project Objectives",
+    "objectivesDesc": "The project aims to achieve the following objectives:",
+    "objectives": {
+      "1": {
+        "title": "Objective One",
+        "desc": "Describe the first key objective of your project."
+      },
+      "2": {
+        "title": "Objective Two",
+        "desc": "Describe the second key objective of your project."
+      },
+      "3": {
+        "title": "Objective Three",
+        "desc": "Describe the third key objective of your project."
+      },
+      "4": {
+        "title": "Objective Four",
+        "desc": "Describe the fourth key objective of your project."
+      },
+      "5": {
+        "title": "Objective Five",
+        "desc": "Describe the fifth key objective of your project."
+      }
+    },
+    "experimentation": "Implementation",
+    "outputsLabel": "Project Results",
+    "outputsTitle": "Project Results",
+    "outputsDesc": "The project develops a set of main outputs. These outputs are adapted, tested, and made freely available.",
+    "outputs": {
+      "outputOne": {
+        "title": "Output One",
+        "desc": "A description of Output One — what it contains, who it is for, and how it is used."
+      },
+      "boardGame": {
+        "title": "Output Two",
+        "desc": "A description of Output Two — what it contains, who it is for, and how it is used."
+      },
+      "manageMoney": {
+        "title": "Output Three",
+        "desc": "A description of Output Three — what it contains, who it is for, and how it is used."
+      }
+    },
+    "status": {
+      "planned": "Planned",
+      "inProgress": "In Progress",
+      "ongoing": "Ongoing",
+      "inDevelopment": "In Development",
+      "completed": "Completed"
+    },
+    "ctaTitle": "Access Our Materials",
+    "ctaDesc": "Download our outputs or contact us for more information."
+  },
+  "deliverables": {
+    "pageTitle": "Project Results",
+    "pageDescription": "Explore the outputs and materials developed within the project",
+    "workstreams": {
+      "financialTraining": {
+        "title": "Output One",
+        "desc": "A description of Output One workstream."
+      },
+      "boardGame": {
+        "title": "Output Two",
+        "desc": "A description of Output Two workstream."
+      },
+      "trainingProgram": {
+        "title": "Output Three",
+        "desc": "A description of Output Three workstream."
+      },
+      "outputOne": {
+        "title": "Output One",
+        "desc": "A description of the Output One workstream."
+      },
+      "outputTwo": {
+        "title": "Output Two",
+        "desc": "A description of the Output Two workstream."
+      },
+      "outputThree": {
+        "title": "Output Three",
+        "desc": "A description of the Output Three workstream."
+      }
+    },
+    "items": {
+      "outputOne": {
+        "title": "Output One",
+        "desc": "A full description of Output One — what it contains, who it is for, and how it is structured.",
+        "materials": [
+          "Material type one",
+          "Material type two",
+          "Material type three",
+          "Material type four"
+        ]
+      },
+      "outputOneTrainer": {
+        "title": "Output One — Trainer Resources",
+        "desc": "Supplementary resources for trainers delivering Output One."
+      },
+      "boardGame": {
+        "title": "Output Two",
+        "desc": "A full description of Output Two — what it contains, who it is for, and how it is structured.",
+        "materials": ["Component one", "Component two", "Component three", "Component four"]
+      },
+      "gameCards": {
+        "title": "Output Two — Supplementary Materials",
+        "desc": "Additional materials that complement the main Output Two package."
+      },
+      "manageMoney": {
+        "title": "Output Three",
+        "desc": "A full description of Output Three — what it contains, who it is for, and how it is structured.",
+        "materials": [
+          "Material type one",
+          "Material type two",
+          "Material type three",
+          "Material type four"
+        ]
+      },
+      "worksheets": {
+        "title": "Worksheets & Practical Guides",
+        "desc": "Supporting worksheets and practical guides for use alongside the project outputs."
+      },
+      "outputTwo": {
+        "title": "Output Two",
+        "desc": "A full description of Output Two — what it contains, who it is for, and how it is structured.",
+        "materials": ["Component one", "Component two", "Component three", "Component four"]
+      },
+      "outputThree": {
+        "title": "Output Three",
+        "desc": "A full description of Output Three — what it contains, who it is for, and how it is structured.",
+        "materials": [
+          "Material type one",
+          "Material type two",
+          "Material type three",
+          "Material type four"
+        ]
+      }
+    },
+    "underDevelopment": "Under Development",
+    "cta": {
+      "viewDetails": "View Details",
+      "backToDeliverables": "Back to Results"
+    }
+  },
+  "Deliverables": {
+    "underDevelopment": "Under Development",
+    "cta": {
+      "viewDetails": "View Details",
+      "backToDeliverables": "Back to Results"
+    }
+  },
+  "Publications": {
+    "heroTag": "Publications",
+    "heroTitle": "Publications & Reports",
+    "heroSubtitle": "Research and documentation from the project",
+    "downloadPdf": "Download PDF",
+    "doi": "DOI",
+    "readMore": "Read More",
+    "noPublications": {
+      "title": "No Publications Yet",
+      "desc": "Publications will be added as the project progresses."
+    }
+  },
+  "Admin": {
+    "title": "Project Admin",
+    "viewPublicSite": "View Public Site",
+    "loading": "Loading...",
+    "accessDenied": {
+      "title": "Access Denied",
+      "message": "You do not have permission to access this area.",
+      "goToDashboard": "Go to Dashboard"
+    },
+    "nav": {
+      "dashboard": "Dashboard",
+      "partners": "Partners",
+      "projectActivity": "Project Activity",
+      "events": "Events",
+      "publications": "Publications",
+      "downloads": "Downloads",
+      "analytics": "Analytics",
+      "messages": "Messages",
+      "users": "Users",
+      "changeHistory": "Change History",
+      "auditLogs": "Audit Logs",
+      "settings": "Settings",
+      "themes": "Themes",
+      "pages": "Pages",
+      "translations": "Translations"
+    },
+    "login": {
+      "title": "Admin Login",
+      "subtitle": "Sign in to manage project content",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "signInButton": "Sign In",
+      "signingIn": "Signing in...",
+      "forgotPassword": "Forgot password?"
+    }
+  },
+  "TermsConditions": {
+    "heroTitle": "Terms & Conditions",
+    "heroSubtitle": "Terms of use for this website",
+    "lastUpdated": "Last Updated",
+    "contactUs": "Contact Us",
+    "ctaTitle": "Questions?",
+    "ctaDesc": "Contact us if you have any questions about our terms.",
+    "privacyLink": "Privacy Policy",
+    "euFunding": {
+      "title": "Funding Disclaimer",
+      "badge": "Funded Project",
+      "content": "This project has been funded with support from [Programme/Organisation]. The funder's support does not constitute an endorsement of the contents, which reflect the views only of the authors."
+    },
+    "additionalInfo": {
+      "externalLinksTitle": "External Links",
+      "externalLinksDesc": "This website may contain links to external websites. We are not responsible for the content of external sites.",
+      "governingLawTitle": "Governing Law",
+      "governingLawDesc": "These terms are governed by the applicable laws of the coordinating organisation's country."
+    }
+  },
+  "PrivacyPolicy": {
+    "heroTitle": "Privacy Policy",
+    "heroSubtitle": "How we handle your data",
+    "lastUpdated": "Last Updated",
+    "contactUs": "Contact Us",
+    "ctaTitle": "Questions About Privacy?",
+    "ctaDesc": "Contact us if you have any questions about how we handle your data.",
+    "termsLink": "Terms & Conditions",
+    "additionalInfo": {
+      "childrenTitle": "Children's Privacy",
+      "childrenDesc": "This website is not intended for children under 16.",
+      "dataSecurityTitle": "Data Security",
+      "dataSecurityDesc": "We implement appropriate technical and organisational measures to protect your personal data."
+    }
+  },
+  "ContactForm": {
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Your email address",
+    "messageLabel": "Message",
+    "messagePlaceholder": "How can we help you?",
+    "sending": "Sending...",
+    "sendMessage": "Send Message",
+    "success": "Thank you! Your message has been sent successfully. We will get back to you soon.",
+    "error": "Something went wrong. Please try again later.",
+    "networkError": "Network error. Please check your connection and try again."
+  },
+  "SearchBox": {
+    "recentSearches": "Recent Searches",
+    "searching": "Searching...",
+    "noResults": "No results for",
+    "noResultsHint": "Try different keywords or check your spelling.",
+    "result": "result",
+    "results": "results",
+    "navigate": "↑↓ Navigate",
+    "select": "↵ Select",
+    "close": "Esc Close"
+  },
+  "EventsFilter": {
+    "searchPlaceholder": "Search events...",
+    "category": "Category:",
+    "year": "Year:"
+  },
+  "PublicationsFilter": {
+    "searchPlaceholder": "Search publications...",
+    "year": "Year:",
+    "type": "Type:"
+  },
+  "ProjectActivityCard": {
+    "categories": {
+      "tpm": "Project Meeting",
+      "seminar": "Seminar",
+      "multiplierEvent": "Multiplier Event",
+      "materialDevelopment": "Material Development",
+      "testingPhase": "Testing Phase",
+      "trainingWorkshop": "Training Workshop"
+    },
+    "dateTBD": "Date TBD",
+    "locationTBD": "Location TBD",
+    "viewDetails": "View Details"
+  },
+  "PartnerCard": {
+    "coordinator": "Coordinator",
+    "visitWebsite": "Visit Website",
+    "noWebsite": "No website available"
+  },
+  "Maintenance": {
+    "title": "Under Maintenance",
+    "subtitle": "We are updating the site to bring you a better experience.",
+    "statusText": "Maintenance in progress",
+    "defaultMessage": "We will be back shortly. Thank you for your patience.",
+    "keepInTouch": "Keep in touch",
+    "contactUrgent": "Contact us for urgent matters",
+    "accessingPath": "You were accessing:"
+  }
+}

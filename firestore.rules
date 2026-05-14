@@ -1,0 +1,117 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isAdmin() {
+      return isAuthenticated() && 
+        exists(/databases/$(database)/documents/adminUsers/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/adminUsers/$(request.auth.uid)).data.role == 'admin' &&
+        get(/databases/$(database)/documents/adminUsers/$(request.auth.uid)).data.isActive == true;
+    }
+    
+    function isEditor() {
+      return isAuthenticated() && 
+        exists(/databases/$(database)/documents/adminUsers/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/adminUsers/$(request.auth.uid)).data.role in ['admin', 'editor'] &&
+        get(/databases/$(database)/documents/adminUsers/$(request.auth.uid)).data.isActive == true;
+    }
+    
+    function isPublished() {
+      return resource.data.status == 'published';
+    }
+    
+    // Events collection
+    match /events/{eventId} {
+      allow read: if isPublished() || isEditor();
+      allow create, update: if isEditor();
+      allow delete: if isAdmin();
+    }
+    
+    // Publications collection
+    match /publications/{publicationId} {
+      allow read: if isPublished() || isEditor();
+      allow create, update: if isEditor();
+      allow delete: if isAdmin();
+    }
+    
+    // Downloads collection
+    match /downloads/{downloadId} {
+      allow read: if isPublished() || isEditor();
+      allow create, update: if isEditor();
+      allow delete: if isAdmin();
+      
+      // Allow public increment of downloadCount
+      allow update: if !isEditor() && 
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['downloadCount']) &&
+        request.resource.data.downloadCount == resource.data.downloadCount + 1;
+    }
+    
+    // Site Pages collection
+    match /sitePages/{pageId} {
+      allow read: if isPublished() || isEditor();
+      allow create, update: if isEditor();
+      allow delete: if isAdmin();
+    }
+    
+    // Contact Messages collection - public can create, only admins can read/delete
+    match /contactMessages/{messageId} {
+      allow create: if true; // Public can submit contact forms
+      allow read, update: if isEditor();
+      allow delete: if isAdmin();
+    }
+    
+    // Admin Users collection - strict access control
+    match /adminUsers/{userId} {
+      // Users can read their own doc, admins can read all
+      allow read: if isAuthenticated() && (request.auth.uid == userId || isAdmin());
+      // Only admins can create/update/delete admin users
+      allow create, update, delete: if isAdmin();
+    }
+    
+    // Audit Logs collection - only admins can read, system writes via Admin SDK
+    // Audit Logs collection - system writes via Admin SDK
+    match /auditLogs/{logId} {
+      allow read: if isEditor();
+      allow write: if false; // Only server-side writes allowed
+    }
+    
+    // Analytics Daily stats
+    match /analyticsDaily/{dayId} {
+      allow read: if isEditor();
+      allow write: if false;
+    }
+    
+    // System Logs
+    match /systemLogs/{logId} {
+      allow read: if isEditor();
+      allow write: if false;
+    }
+    
+    // Site Settings collection
+    match /settings/{settingId} {
+      allow read: if true; // Public settings readable
+      allow write: if isAdmin();
+    }
+    
+    // Partners collection
+    match /partners/{partnerId} {
+      allow read: if isPublished() || isEditor();
+      allow create, update: if isEditor();
+      allow delete: if isAdmin();
+    }
+    
+    // Project Activities collection
+    match /projectActivities/{activityId} {
+      allow read: if isPublished() || isEditor();
+      allow create, update: if isEditor();
+      allow delete: if isAdmin();
+    }
+  }
+}
+
